@@ -38,6 +38,15 @@ export const EXPERIENCES = [
 
   export const PROJECTS = [
     {
+      title: "SupportAI - AI-Powered helpdesk & Ticket Management System",
+      image: project1,
+      url: "https://shyam-video-call.onrender.com",
+      description:
+        "Developed an AI-powered helpdesk and ticket management system featuring automated ticket classification, priority prediction, and an intelligent conversational chatbot. Integrated Ollama (Llama 3.2) and Retrieval-Augmented Generation (RAG) for context-aware support responses. Implemented secure REST APIs, JWT authentication, role-based access control, and containerized the application using Docker Compose.",
+      technologies: ["Java", "Spring Boot", "Spring Security", "MySQL", "Ollama", "Llama 3.2", "Generative AI", "RAG", "REST APIs","Docker", "Docker Compose"],
+    },
+
+    {
       title: "Shyam Video Call",
       image: project1,
       url: "https://shyam-video-call.onrender.com",
@@ -46,12 +55,12 @@ export const EXPERIENCES = [
       technologies: ["Tailwind", "HTML", "React", "MongoDB", "Javascript", "Node.js", "Socket.io", "JWT"],
     },
     {
-      title: "Voyage Villas",
+      title: "TravelerStay",
       image: project2,
       url: "https://airbnb-gvx3.onrender.com",
       description:
-        "Architected and executed the Voyage Villas travel booking website, achieving a 40% boost in overall performance and slashing page load times by 50% through advanced optimization techniques and responsive design practices.",
-      technologies: ["HTML", "CSS", "Javascript", "EJS", "Passport", "Express.js", "MongoDB", "Node.js"],
+        "Developed a full-stack property booking platform featuring secure JWT authentication, role-based access control, property search and filtering, booking management, and user reviews. Implemented RESTful APIs, centralized exception handling, request validation, and automated backend testing, following layered architecture and clean coding practices.",
+      technologies: ["Java", "Spring Boot", "Spring Security", "MySQL", "REST APIs","Docker", "Docker Compose"],
     },
     {
       title: "Portfolio Website",
