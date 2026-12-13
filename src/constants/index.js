@@ -4,6 +4,7 @@ import project3 from "../assets/projects/project-33.png";
 import SRTTC from "../assets/SRTTC.png"
 import ASM from "../assets/ASM.png"
 import SMC from "../assets/SMC.png"
+import projectAi from "../assets/projects/projectAI.webp";
 
 export const HERO_CONTENT = `I am a Artificial Intelligence and Data Science Engineering student at SRTTC Pune, with a strong foundation in full-stack web development, utilizing React.js, Node.js, and databases like MongoDB and MySQL. I have contributed to developing scalable solutions that improve user experience and system performance. Alongside my technical expertise, I have held leadership roles in student organizations, enhancing my interpersonal and management skills. Driven by a passion for technology and continuous learning, I am committed to contributing to innovative projects that push the boundaries of software development.`;
 
@@ -39,7 +40,7 @@ export const EXPERIENCES = [
   export const PROJECTS = [
     {
       title: "SupportAI - AI-Powered helpdesk & Ticket Management System",
-      image: project1,
+      image: projectAi,
       url: "https://shyam-video-call.onrender.com",
       description:
         "Developed an AI-powered helpdesk and ticket management system featuring automated ticket classification, priority prediction, and an intelligent conversational chatbot. Integrated Ollama (Llama 3.2) and Retrieval-Augmented Generation (RAG) for context-aware support responses. Implemented secure REST APIs, JWT authentication, role-based access control, and containerized the application using Docker Compose.",
