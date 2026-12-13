@@ -41,7 +41,7 @@ export const EXPERIENCES = [
     {
       title: "SupportAI - AI-Powered helpdesk & Ticket Management System",
       image: projectAi,
-      url: "https://shyam-video-call.onrender.com",
+      url: "https://supportai.onrender.com",
       description:
         "Developed an AI-powered helpdesk and ticket management system featuring automated ticket classification, priority prediction, and an intelligent conversational chatbot. Integrated Ollama (Llama 3.2) and Retrieval-Augmented Generation (RAG) for context-aware support responses. Implemented secure REST APIs, JWT authentication, role-based access control, and containerized the application using Docker Compose.",
       technologies: ["Java", "Spring Boot", "Spring Security", "MySQL", "Ollama", "Llama 3.2", "Generative AI", "RAG", "REST APIs","Docker", "Docker Compose"],
